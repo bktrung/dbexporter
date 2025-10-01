@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\DBExporter.DatabaseObjects\DBExporter.DatabaseObjects.csproj" />
+      <ProjectReference Include="..\DBExporter.DatabaseBuilders.Postgres\DBExporter.DatabaseBuilders.Postgres.csproj" />
+      <ProjectReference Include="..\DBExporter.Options\DBExporter.Options.csproj" />
+    </ItemGroup>
+
+</Project>

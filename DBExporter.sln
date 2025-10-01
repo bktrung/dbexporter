@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DBExporter", "DBExporter\DBExporter.csproj", "{647D85A0-3DED-4951-9549-86BEA7266E7E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DBExporter.Options", "DBExporter.Options\DBExporter.Options.csproj", "{857AD3D6-CA67-4229-BD0D-5A3A6ED527EE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DBExporter.DatabaseBuilders", "DBExporter.DatabaseBuilders\DBExporter.DatabaseBuilders.csproj", "{A69032CA-39DE-48DC-A51A-F175E3CB58D4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DBExporter.DatabaseObjects", "DBExporter.DatabaseObjects\DBExporter.DatabaseObjects.csproj", "{D3439032-B170-41B7-8C39-B00AF8F9EF3C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DBExporter.DatabaseBuilders.Postgres", "DBExporter.DatabaseBuilders.Postgres\DBExporter.DatabaseBuilders.Postgres.csproj", "{483ED79C-6BD3-4D30-85B4-574F482AE136}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{647D85A0-3DED-4951-9549-86BEA7266E7E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{647D85A0-3DED-4951-9549-86BEA7266E7E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{647D85A0-3DED-4951-9549-86BEA7266E7E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{647D85A0-3DED-4951-9549-86BEA7266E7E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{857AD3D6-CA67-4229-BD0D-5A3A6ED527EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{857AD3D6-CA67-4229-BD0D-5A3A6ED527EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{857AD3D6-CA67-4229-BD0D-5A3A6ED527EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{857AD3D6-CA67-4229-BD0D-5A3A6ED527EE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A69032CA-39DE-48DC-A51A-F175E3CB58D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A69032CA-39DE-48DC-A51A-F175E3CB58D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A69032CA-39DE-48DC-A51A-F175E3CB58D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A69032CA-39DE-48DC-A51A-F175E3CB58D4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D3439032-B170-41B7-8C39-B00AF8F9EF3C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3439032-B170-41B7-8C39-B00AF8F9EF3C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3439032-B170-41B7-8C39-B00AF8F9EF3C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3439032-B170-41B7-8C39-B00AF8F9EF3C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{483ED79C-6BD3-4D30-85B4-574F482AE136}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{483ED79C-6BD3-4D30-85B4-574F482AE136}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{483ED79C-6BD3-4D30-85B4-574F482AE136}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{483ED79C-6BD3-4D30-85B4-574F482AE136}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
