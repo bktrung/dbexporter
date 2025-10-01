@@ -7,4 +7,10 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
+    <ItemGroup>
+      <ProjectReference Include="..\DBExporter.DatabaseBuilders\DBExporter.DatabaseBuilders.csproj" />
+      <ProjectReference Include="..\DBExporter.DatabaseWriter\DBExporter.DatabaseWriter.csproj" />
+      <ProjectReference Include="..\DBExporter.Options\DBExporter.Options.csproj" />
+    </ItemGroup>
+
 </Project>

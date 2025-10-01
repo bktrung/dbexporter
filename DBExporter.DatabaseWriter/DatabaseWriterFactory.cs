@@ -6,12 +6,12 @@ namespace DBExporter.DatabaseWriter;
 
 public class DatabaseWriterFactory : IDataWriterFactory
 {
-    public IDataWriter? GetDataWriter(ExportFormats exportFormat)
+    public IDataWriter GetDataWriter(ExportFormats exportFormat)
     {
         return exportFormat switch
         {
             ExportFormats.Csv => new CsvDataWriter(),
-            _ => null,
+            _ => throw new NotSupportedException($"Export format '{exportFormat}' is not supported."),
         };
     }
 }

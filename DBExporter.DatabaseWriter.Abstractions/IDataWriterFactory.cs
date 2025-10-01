@@ -4,5 +4,5 @@ namespace DBExporter.DatabaseWriter.Abstractions;
 
 public interface IDataWriterFactory
 {
-    IDataWriter? GetDataWriter(ExportFormats exportFormat);
+    IDataWriter GetDataWriter(ExportFormats exportFormat);
 }
