@@ -4,7 +4,6 @@ public class DatabaseOptions
 {
     public string ConnectionString { get; set; } = string.Empty;
     public string SelectQuery {  get; set; } = string.Empty;
-    public string TableNames {  get; set; } = string.Empty; // a coma-separated table list
     public ServerTypes ServerType { get; set; } = ServerTypes.Postgres;
-    public bool IsExportFromQuery => string.IsNullOrEmpty(SelectQuery);
+    public bool IsExportFromQuery => !string.IsNullOrEmpty(SelectQuery);
 }

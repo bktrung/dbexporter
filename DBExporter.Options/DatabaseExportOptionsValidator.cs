@@ -6,12 +6,11 @@ public class SourceOptionsValidator : IDatabaseExportOptionsValidator
     {
         ArgumentNullException.ThrowIfNull(options, nameof(options));
 
-        if (!(string.IsNullOrWhiteSpace(options.DatabaseOptions.SelectQuery)
-              ^ string.IsNullOrWhiteSpace(options.DatabaseOptions.TableNames)))
+        if (string.IsNullOrWhiteSpace(options.DatabaseOptions.SelectQuery))
         {
-            throw new ArgumentException("Only SelectQuery or TableNames can be set");
+            throw new ArgumentException("Select query is required");
         }
     }
 
-    public static readonly SourceOptionsValidator Instance = new(); // // normally we only need exactly 1 instance
+    public static readonly SourceOptionsValidator Instance = new(); // normally we only need exactly 1 instance
 }

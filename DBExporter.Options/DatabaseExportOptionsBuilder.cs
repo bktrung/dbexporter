@@ -8,7 +8,7 @@ public class DatabaseExportOptionsBuilder(string[] args, IEnumerable<IDatabaseEx
     private readonly string[] _args = args;
     private readonly IEnumerable<IDatabaseExportOptionsValidator> _validators = validators ?? [];
     public Func<DateTime> CurrentTimeFunc { get; set; } = () => DateTime.Now;
-    public string FileDateTimeFormat { get; set; } = "yyyy-MM-dd HH:mm:ss";
+    public string FileDateTimeFormat { get; set; } = "yyyyMMdd_HHmmss";
 
     public DatabaseExportOptions Build()
     {
@@ -73,14 +73,7 @@ public class DatabaseExportOptionsBuilder(string[] args, IEnumerable<IDatabaseEx
             {
                 options.ExportOptions.AppendExportTimeToFileName = true;
             }
-            else if (arg.StartsWith("-q:"))
-            {
-                options.DatabaseOptions.SelectQuery = arg[3..];
-            }
-            else if (arg.StartsWith("-t:"))
-            {
-                options.DatabaseOptions.SelectQuery = arg[3..];
-            }
+            
             else
             {
                 throw new ArgumentException($"Unknown option: {arg}");
@@ -111,9 +104,9 @@ public class DatabaseExportOptionsBuilder(string[] args, IEnumerable<IDatabaseEx
 
     protected DatabaseExportOptions Validate(DatabaseExportOptions options)
     {
-        foreach (var arg in _validators)
+        foreach (var validator in _validators)
         {
-            arg.Validate(options);
+            validator.Validate(options);
         }
 
         return options;

@@ -68,11 +68,11 @@ class Program
     private static void ExportToZipFile(ExportSource database, ExportOptions exportOptions)
     {
         using FileStream zipFile = new(exportOptions.FileName, FileMode.Create);
-        using (ZipArchive archive = new(zipFile, ZipArchiveMode.Update))
+        using (ZipArchive archive = new(zipFile, ZipArchiveMode.Create))
         {
             var entryName = Path.GetFileName(exportOptions.FileName);
 
-            if (!Path.GetExtension(entryName).EndsWith(".zip", StringComparison.OrdinalIgnoreCase))
+            if (Path.GetExtension(entryName).EndsWith(".zip", StringComparison.OrdinalIgnoreCase))
             {
                 entryName = Path.GetFileNameWithoutExtension(entryName);
             }

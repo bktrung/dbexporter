@@ -14,6 +14,13 @@ public class CsvDataWriter : IDataWriter
         using var csv = new CsvWriter(writer, CultureInfo.InvariantCulture);
 
         var columns = database.Reader.GetColumnSchema();
+        
+        foreach (var column in columns)
+        {
+            csv.WriteField(column.ColumnName);
+        }
+        csv.NextRecord();
+        
         while (database.Reader.Read())
         {
             for (var i = 0; i < columns.Count; i++)

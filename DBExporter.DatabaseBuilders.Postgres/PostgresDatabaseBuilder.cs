@@ -10,16 +10,18 @@ public class PostgresDatabaseBuilder(string connectionString) : IExportSourceBui
 
     public ExportSource Build(string selectQuery)
     {
+        NpgsqlConnection? conn = null;
+        NpgsqlDataReader? reader = null;
         try
         {
-            var conn = new NpgsqlConnection(
+            conn = new NpgsqlConnection(
                 _connectionString); // don't use using here, we need to keep it open to read data
             conn.Open();
 
             var cmd = conn.CreateCommand();
             cmd.CommandText = selectQuery;
 
-            var reader = cmd.ExecuteReader();
+            reader = cmd.ExecuteReader();
 
             var database = new ExportSource()
             {
@@ -31,6 +33,8 @@ public class PostgresDatabaseBuilder(string connectionString) : IExportSourceBui
         }
         catch
         {
+            conn?.Close();
+            reader?.Close();
             throw;
         }
     }
